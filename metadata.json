@@ -1,0 +1,6 @@
+{
+  "name": "Kambala Portfolio",
+  "description": "Welcome to Kambala, a premium interactive portfolio showcasing skills, certificates, and professional brand settings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
